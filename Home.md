@@ -4,5 +4,5 @@
 
 | Miembro | Código |
 | --------| ------ |
-| Sofia   | 2220251033 |
-|Paula    | 2220251098 |
+|Paula Daniela Cubillos  | 2220251098 |
+|Ana Sofia Vergara | 2220251033 |
