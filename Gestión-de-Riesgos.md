@@ -1,6 +1,6 @@
 Es posible que durante el desarrollo del proyecto se manifiesten algunos riesgos que afecten el cumplimiento de los objetivos. Para ello se identifican los principales riesgos, con su posible impacto y sus estrategias de mitigación.
 
-| Riesgo | Probabilidad | Impacto |
+| Nombre del riesgo | Probabilidad | Impacto |
 | ------ | ------------ | ------- |
 | 1. Acceso no autorizado a documentos confidenciales de la empresa | Posible | Catastrófico |
 | 2. Pérdida de documentos almacenados en el sistema | Poco probable | Mayor |
@@ -9,6 +9,7 @@ Es posible que durante el desarrollo del proyecto se manifiesten algunos riesgos
 | 5. Baja implementación de las empresas debido a resistencia al cambio digital | Posible | Mayor |
 | 6. Retrasos en la entrega por la complejidad del sistema de carga y descarga de archivos | Muy probable | Mayor |
 
+---------
 
 | Descripción del riesgo | Categoría del riesgo | Estrategia de mitigación |
 | ---------------------- | -------------------- | ------------------------ |
