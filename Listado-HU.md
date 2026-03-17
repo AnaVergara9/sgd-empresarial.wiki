@@ -8,4 +8,4 @@
 | [HU06](HU06)  | Visualizar hilos por subcanal | Como usuario quiero ver los hilos dentro de un subcanal para identificar información específica disponible. |
 | [HU07](HU07)  | Subir documentos en un hilo | Como usuario quiero subir documentos dentro de un hilo para registrar información específica e importante de la empresa. |
 | [HU08](HU08)  | Visualizar documentos en orden cronológico | Como usuario quiero visualizar los documentos dentro de un hilo como mensajes en un chat para consultar la información en orden cronológico. |
-| [HU09](HU09)  | Descargar documentos | Como usuario quiero descargar documentos almacenados para utilizarlos cuando sea necesario. |
+| [HU09](HU09)  | Descargar documentos | Como usuario o administrador quiero descargar documentos almacenados para utilizarlos cuando sea necesario. |
