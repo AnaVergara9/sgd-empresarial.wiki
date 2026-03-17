@@ -2,7 +2,7 @@
 | ------------- | ------ | ----------- |
 | [HU01](HU01)  | Crear canales | Como administrador quiero crear canales y asignarle un nombre, para almacenar la información de la empresa de forma ordenada. |
 | [HU02](HU02)  | Visualizar canales creados | Como usuario quiero visualizar los canales creados para acceder a la información que necesito consultar. |
-| [HU03](HU03)  | Crear subcanales dentro de un canal | Como administrador quiero crear subcanales dentro de cada canal para organizar la información de la manera en que yo considere. |
+| [HU03](HU03)  | Crear subcanales dentro de un canal | Como administrador quiero crear subcanales dentro de cada canal para organizar la información de la manera que yo considere. |
 | [HU04](HU04)  | Visualizar áreas dentro de un canal | Como usuario quiero ver las áreas de la empresa dentro de un canal anual para encontrar la información del departamento correspondiente. |
 | [HU05](HU05)  | Crear hilos dentro de un área | Como administrador quiero crear categorías dentro de cada área para organizar los diferentes tipos de reportes y facilitar la gestión de la información. |
 | [HU06](HU06)  | Visualizar hilos por categoría | Como usuario quiero ver los hilos dentro de un área para identificar las diferentes categorías disponibles. |
