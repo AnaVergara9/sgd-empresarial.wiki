@@ -14,14 +14,8 @@
 * [MockUps](MockUps)
 
 ---
-## Estimación de Costos
+## Gestión del proyecto 
 * [Estimación de Costos](Estimación-de-Costos)
-
----
-## Gestión de Riesgos
 * [Gestión de Riesgos](Gestión-de-Riesgos)
-
----
-## Herramientas que se utilizarán
 * [Herramientas](Herramientas)
 ---
