@@ -4,8 +4,8 @@
 ---
 ## Diagramas
 * User flow
-* Diagrama de clases
-* Diagrama de secuencias
+* [Diagrama Clases](Diagrama-Clases)
+* Diagrama Secuencias
 ---
 ## MockUps
 * MockUps
