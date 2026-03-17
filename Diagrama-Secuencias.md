@@ -1,1 +1,1 @@
-<img width="1290" height="1750" alt="Diagrama de secuencia - IS2" src="https://github.com/user-attachments/assets/b29f4956-2d94-4025-8643-3f9a16f6f8ea" />
+<img width="1261" height="1527" alt="Diagrama de secuencia - IS2" src="https://github.com/user-attachments/assets/97cbad22-4e14-434e-b298-5de1aca1cbdf" />
