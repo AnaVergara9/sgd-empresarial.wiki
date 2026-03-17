@@ -5,3 +5,4 @@ MockUp general, con las principales funcionalidades de la página web con vista 
 ----
 
 MockUp general, con las principales funcionalidades de la página web con vista de Administrador:
+![Mock Up Gestión Documental admin](https://github.com/user-attachments/assets/382ade10-959f-427d-a859-790f2b594fc1)
