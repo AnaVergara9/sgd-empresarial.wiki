@@ -8,7 +8,7 @@
 * [Diagrama de Casos de Uso](Casos-de-Uso)
 * [Diagrama Clases](Diagrama-Clases)
 * [Diagrama Secuencias](Diagrama-Secuencias)
-* [Diagrama E-R](Diagrama-E-R)
+* [Diagrama E-R](Diagrama E-R)
 
 ---
 ## MockUps
