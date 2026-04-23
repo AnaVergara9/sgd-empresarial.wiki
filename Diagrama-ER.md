@@ -1,1 +1,1 @@
-![alt](<img width="1042" height="890" alt="image" src="https://github.com/user-attachments/assets/ee2dc21a-35bb-44ec-93ac-4c67b093b214" />)
+![DiagramaER](<img width="1042" height="890" alt="image" src="https://github.com/user-attachments/assets/ee2dc21a-35bb-44ec-93ac-4c67b093b214" />)
